@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Comissão de Vendas",
+  "description": "Uma aplicação simples e elegante para calcular e acompanhar comissões de vendas. Defina sua porcentagem, adicione vendas com números de pedido e veja seus ganhos totais.",
+  "requestFramePermissions": []
+}
